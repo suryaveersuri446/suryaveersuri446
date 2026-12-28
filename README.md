@@ -9,7 +9,7 @@ I work where sales and data meet. I've generated $600K in sales in 8 months, and
 
 ## Featured project
 
-**[SF Happy Hours](https://claude.ai/artifact/2vwCd4TGnja3e9uS7GVn3C)**: a searchable guide to 294 San Francisco happy hours with live filters, a heat map, and a confidence level on every listing. I directed Claude to write the code and combine the data from multiple sources.
+**[SF Happy Hours](https://suryaveersuri446.github.io/sf-happy-hours/)**: a searchable guide to 294 San Francisco happy hours with live filters, a heat map, and a confidence level on every listing. I directed Claude to write the code and combine the data from multiple sources.
 
 ## Tools
 
