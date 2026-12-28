@@ -1,4 +1,4 @@
-# Hi, I'm Suri
+# Hi, I'm Suryaveer
 
 I work where sales and data meet. I've generated $600K in sales in 8 months, and I use data and AI tools to work out where to focus next.
 
