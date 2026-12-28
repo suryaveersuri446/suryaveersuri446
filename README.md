@@ -1,49 +1,16 @@
-# SF Happy Hours
+# Hi, I'm Suri
 
-A searchable guide to 294 happy hours across San Francisco: when they run, what's on the menu, and which ones are pouring right now.
+I work where sales and data meet. I've generated $600K in sales in 8 months, and I use data and AI tools to work out where to focus next.
 
-**[Open the live site](https://claude.ai/artifact/2vwCd4TGnja3e9uS7GVn3C)**
+- **Studying:** Applied MBA in Data Analytics, starting January 2027
+- **Background:** B2B prospecting, sales, and marketing analytics, with a business analytics degree from the University of San Francisco
+- **Interested in:** GTM, growth and strategy, analyst, and revenue operations roles
+- **Based in:** San Francisco
 
-![SF Happy Hours home page](screenshot.png)
+## Featured project
 
-## Why I built it
+**[SF Happy Hours](https://claude.ai/artifact/2vwCd4TGnja3e9uS7GVn3C)**: a searchable guide to 294 San Francisco happy hours with live filters, a heat map, and a confidence level on every listing. I directed Claude to write the code and combine the data from multiple sources.
 
-Happy hour information is scattered across city guides, bar websites, and listing sites, and those sources often disagree. I wanted one place that pulls it together and is honest about how reliable each listing is.
+## Tools
 
-## What it does
-
-- Shows which bars are in happy hour now or starting within the hour
-- Filters by neighborhood, time, and deal type
-- Charts how many bars are in happy hour by half hour, for any day
-- Maps where happy hours cluster, with a time slider
-- Gives every bar a shareable link, plus Yelp and OpenTable links
-
-![Heat map of happy hours at 5pm on a Wednesday](map.png)
-
-## How the data was checked
-
-Each listing shows its source and one of three confidence levels:
-
-| Level | Listings |
-|---|---|
-| Confirmed by the bar's own site or reservation listing | 5 |
-| Matches a second source | 43 |
-| Only one source, call ahead | 246 |
-
-Where sources conflict, the listing says so.
-
-## Known limits
-
-- Most listings still rest on a single source, and happy hours change often. Data was last checked in December 2026.
-- 54 listings have hours but no deal details.
-- Map dots are estimated from the address or neighborhood and can be off by a block or two.
-
-## How it was built
-
-I chose the idea, features, and data sources, and directed Claude (Anthropic's AI) to write the code and gather the data. I reviewed each version and set what to fix next.
-
-The site is one `index.html` file in plain HTML, CSS, and JavaScript, with no framework or build step. To run it, download the file and open it in a browser.
-
-## Sources
-
-The Infatuation, The Bold Italic, Secret San Francisco, InsideHook, 7x7, Happy Hour Map, SF Times, Happy Hour Friends, bars' own websites, and OpenTable listings.
+SQL · Python · R · Excel · Google Analytics · Claude
